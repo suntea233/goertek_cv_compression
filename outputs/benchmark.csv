@@ -1,0 +1,3 @@
+model_name,model_path,model_size_MB,num_images,total_time_sec,latency_ms_per_image,fps
+PyTorch FP32,yolo11n.pt,5.354,300,9.2945,30.982,32.277
+yolo11n_pruned_s30.pt (Pruned),/home/test/lx/goertek_cv_compression/models/yolo11n_pruned_s30.pt,5.36,300,9.5637,31.879,31.369

@@ -1,0 +1,2 @@
+model_path,target_prune_amount,zero_params,total_params,actual_sparsity
+/home/test/lx/goertek_cv_compression/models/yolo11n_pruned_s30.pt,0.3,782395,2624080,0.29816

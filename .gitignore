@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.onnx
+*.xml
+*.bin
+*.jpg
+*.png
+*.log
+.DS_Store

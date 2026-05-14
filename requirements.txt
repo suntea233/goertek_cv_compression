@@ -1,0 +1,12 @@
+ai2thor
+ultralytics
+openvino
+nncf
+onnx
+onnxruntime
+opencv-python-headless
+numpy
+pandas
+tqdm
+matplotlib
+psutil
